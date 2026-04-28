@@ -1,0 +1,9 @@
+node_modules/
+build/
+.env
+.env.*
+*.log
+*.pyc
+__pycache__/
+.DS_Store
+.pr-body.md
